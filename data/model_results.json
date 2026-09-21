@@ -1,0 +1,46 @@
+{
+  "stat_tests": {
+    "chi2_contract_churn": {
+      "chi2": 27.715,
+      "p_value": 0.0,
+      "dof": 2,
+      "significant_at_0.05": true
+    },
+    "chi2_payment_churn": {
+      "chi2": 3.87,
+      "p_value": 0.14446,
+      "dof": 2,
+      "significant_at_0.05": false
+    },
+    "ttest_tenure": {
+      "t_stat": -34.535,
+      "p_value": 0.0,
+      "mean_churned": 6.0,
+      "mean_retained": 40.15,
+      "significant_at_0.05": true
+    },
+    "ttest_monthlycharges": {
+      "t_stat": 2.646,
+      "p_value": 0.01008,
+      "mean_churned": 129.77,
+      "mean_retained": 111.72,
+      "significant_at_0.05": true
+    }
+  },
+  "model_performance": {
+    "LogisticRegression": {
+      "accuracy": 0.928,
+      "precision": 0.591,
+      "recall": 1.0,
+      "f1": 0.743,
+      "roc_auc": 0.994
+    },
+    "RandomForest": {
+      "accuracy": 0.992,
+      "precision": 1.0,
+      "recall": 0.923,
+      "f1": 0.96,
+      "roc_auc": 1.0
+    }
+  }
+}

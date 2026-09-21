@@ -1,0 +1,11 @@
+{
+  "initial_rows": 500,
+  "final_rows": 500,
+  "missing_values_found": 0,
+  "duplicates_removed": 0,
+  "engineered_features": [
+    "AvgMonthlySpend",
+    "TenureGroup",
+    "ChargeGroup"
+  ]
+}
