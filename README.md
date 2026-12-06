@@ -23,7 +23,7 @@
 11. [Recommendations & Implementation Plan](#11-recommendations--implementation-plan)
 12. [Limitations & Future Work](#12-limitations--future-work)
 13. [Deliverables](#13-deliverables)
-
+14. [Sql Analysis](#14-Sql--Analysis)
 ---
 
 ## 1. Project Overview
@@ -481,6 +481,10 @@ merely correlating with it.
 - ✅ Business implementation plan — **5-phase timeline with owners and quantified ROI**
 
 ---
+## 14. SQL Analysis
+`sql/churn_queries.sql` replicates the key findings in SQL (CTEs, CASE logic,
+window functions): overall churn rate, churn by contract, tenure bands,
+and revenue at risk.
 
 ## License
 
